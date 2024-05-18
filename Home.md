@@ -28,7 +28,8 @@ Download and Install ...
 
 ## Quict Start
 
-* Java Projects
+* Java Project
+* openHarmony
 * AOSP
 * LLVM
 * Linux Kernel
