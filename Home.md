@@ -22,6 +22,10 @@ sudo yum install ...
 sudo dnf install ...
 ```
 
+* Windows
+
+Download and Install ...
+
 ## Quict Start
 
 * Java Projects
